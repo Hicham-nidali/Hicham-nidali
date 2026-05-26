@@ -2,7 +2,7 @@
 
 # Hi there, I'm Hicham Nidali 👋
 
-### 🎓 Software Engineering Student | Full-Stack Developer | Data & AI Enthusiast
+### 🎓 Full-Stack Developer | Data & AI Enthusiast
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hicham-nidali.github.io/portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hicham-nidali)
@@ -18,7 +18,6 @@
 hicham = {
     "name"      : "Hicham Nidali",
     "location"  : "Mohammedia, Morocco 🇲🇦",
-    "education" : "Software Engineering",
     "interests" : ["Data Science", "Deep Learning", "IoT", "Big Data", "Web Dev"],
     "languages" : ["Python", "Java", "PHP", "C++", "JavaScript"],
     "currently" : "Building projects across AI, Big Data, IoT & Full-Stack Web",
